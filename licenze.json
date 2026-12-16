@@ -1,14 +1,5 @@
 {
-  "emesso": "2026-12-16T13:59:49.526Z",
-  "licenze": [
-    {
-      "hash": "202e4ccc82e1fea13161ce3f2385d403ffef38a89c8aa7470ec9e10662a1c348",
-      "scadenza": "2026-12-17",
-      "attiva": true,
-      "dispositivi": [
-        "*"
-      ]
-    }
-  ],
-  "firma": "iNFB/sRI2LxgPCv8ICHvNKkVaoi6lSJhnOUN1lMO4liITBij9fRUPzjxiMf0wW3HDpiI104FWO8BO5Y0ksdMAw=="
+  "emesso": "2026-12-16T14:12:14.755Z",
+  "licenze": [],
+  "firma": "KG5nNF5PmwcLFgLj3WweE5udrCKo9NXzT4GooycqCLpO/ZNk6y/aAdykeKr5sT4hksCykwIoEJCGNnxwPLq7CA=="
 }
