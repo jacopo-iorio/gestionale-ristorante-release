@@ -1,5 +1,12 @@
 {
-  "emesso": "2026-12-16T14:12:14.755Z",
-  "licenze": [],
-  "firma": "KG5nNF5PmwcLFgLj3WweE5udrCKo9NXzT4GooycqCLpO/ZNk6y/aAdykeKr5sT4hksCykwIoEJCGNnxwPLq7CA=="
+  "emesso": "2026-12-16T14:40:05.269Z",
+  "licenze": [
+    {
+      "hash": "f31337a4e8167991b167e8f54170f3005cb54fa421cecdd9acc2fb7bd5c8f8cd",
+      "scadenza": "2027-12-31",
+      "attiva": true,
+      "dispositivi": []
+    }
+  ],
+  "firma": "cNqjk4o+1p7q5j/p35hxkxCnC9DSPcxpcABofybMYbJ6szsc3fuRnIU9ihLNG0XzRQA6ZvrRzxIIGTSuAQoIBg=="
 }
