@@ -1,14 +1,3 @@
 {
-  "emesso": "2026-12-16T12:50:53.661Z",
-  "licenze": [
-    {
-      "hash": "adec6680ba38604cf46dc1582e1c3a4ae1adcf24b31aa30d2da401d8b99b8b23",
-      "scadenza": null,
-      "attiva": true,
-      "dispositivi": [
-        "*"
-      ]
-    }
-  ],
-  "firma": "xGNuhD1cuavPjIDgrzxi7oukBzt2PPSbqoVJ3W3PHo84mWsbsWSMjYdc/dMQmXwr6awvuBMgYnbwJKLxuGqeBw=="
+
 }
