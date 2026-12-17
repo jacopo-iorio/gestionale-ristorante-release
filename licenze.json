@@ -1,5 +1,5 @@
 {
-  "emesso": "2026-12-16T16:51:02.748Z",
+  "emesso": "2026-12-17T08:32:54.456Z",
   "licenze": [
     {
       "hash": "63aac57a1150d1b85a576d39c0c5df801e81354f1d3a342a40b01cfaf71d682a",
@@ -8,7 +8,15 @@
       "dispositivi": [
         "TEA5-PYGU-5TYQ"
       ]
+    },
+    {
+      "hash": "fb60d1274ec0e04285d3571091252067237cca8e91debd41c2d2e4f6da85c9e4",
+      "scadenza": "2027-12-31",
+      "attiva": true,
+      "dispositivi": [
+        "*"
+      ]
     }
   ],
-  "firma": "AjSGiyOJwlyI18QUY7y+cX38xXFLpXNO+80YXu1F0Oo8KOBxpI82mwd7SCFp2HaebGIrqo4QHddZhIbKQOT3CQ=="
+  "firma": "Wb7Fdf8QljKk4R9rqiROvq3+DZSMQpFZXe0TfZ0dojmCArrtDST3hgP3xDK9LumzgkoguI+FqedD0SsVFs43CQ=="
 }
